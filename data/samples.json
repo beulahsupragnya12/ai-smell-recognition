@@ -1,0 +1,179 @@
+
+{
+  "metadata": {
+    "dataset_name": "Simulated Electronic Nose Aroma Samples",
+    "version": "1.0",
+    "sample_count": 6,
+    "weight_definition": "Illustrative simulation weights, not measured chemical concentrations",
+    "description": "Representative aroma molecules used to generate simulated electronic nose responses."
+  },
+  "samples": [
+    {
+      "sample_id": 1,
+      "name": "coffee",
+      "display_name": "Coffee",
+      "molecules": [
+        {
+          "name": "2-Furfurylthiol",
+          "smiles": "C1=COC(=C1)CS",
+          "simulation_weight": 0.35
+        },
+        {
+          "name": "2-Methylpyrazine",
+          "smiles": "Cc1cnccn1",
+          "simulation_weight": 0.20
+        },
+        {
+          "name": "2,5-Dimethylpyrazine",
+          "smiles": "Cc1cnc(C)cn1",
+          "simulation_weight": 0.20
+        },
+        {
+          "name": "Furfural",
+          "smiles": "O=Cc1ccco1",
+          "simulation_weight": 0.15
+        },
+        {
+          "name": "2,3-Butanedione",
+          "smiles": "CC(=O)C(=O)C",
+          "simulation_weight": 0.10
+        }
+      ]
+    },
+    {
+      "sample_id": 2,
+      "name": "vanilla_candle",
+      "display_name": "Vanilla Candle",
+      "molecules": [
+        {
+          "name": "Vanillin",
+          "smiles": "COc1cc(C=O)ccc1O",
+          "simulation_weight": 0.40
+        },
+        {
+          "name": "Ethyl Vanillin",
+          "smiles": "CCOc1cc(C=O)ccc1O",
+          "simulation_weight": 0.30
+        },
+        {
+          "name": "Piperonal",
+          "smiles": "O=Cc1ccc2OCOc2c1",
+          "simulation_weight": 0.20
+        },
+        {
+          "name": "Coumarin",
+          "smiles": "O=c1ccc2ccccc2o1",
+          "simulation_weight": 0.10
+        }
+      ]
+    },
+    {
+      "sample_id": 3,
+      "name": "mint",
+      "display_name": "Peppermint",
+      "molecules": [
+        {
+          "name": "Menthol",
+          "smiles": "CC(C)C1CCC(C)CC1O",
+          "simulation_weight": 0.45
+        },
+        {
+          "name": "Menthone",
+          "smiles": "CC(C)C1CCC(=O)C(C)C1",
+          "simulation_weight": 0.30
+        },
+        {
+          "name": "Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "simulation_weight": 0.15
+        },
+        {
+          "name": "Beta-Pinene",
+          "smiles": "C=C1CC2CCC1(C2)C",
+          "simulation_weight": 0.10
+        }
+      ]
+    },
+    {
+      "sample_id": 4,
+      "name": "lemon",
+      "display_name": "Lemon",
+      "molecules": [
+        {
+          "name": "Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "simulation_weight": 0.60
+        },
+        {
+          "name": "Beta-Pinene",
+          "smiles": "C=C1CC2CCC1(C2)C",
+          "simulation_weight": 0.15
+        },
+        {
+          "name": "Citral",
+          "smiles": "CC(=CCCC(=CC=O)C)C",
+          "simulation_weight": 0.15
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "simulation_weight": 0.10
+        }
+      ]
+    },
+    {
+      "sample_id": 5,
+      "name": "banana",
+      "display_name": "Banana",
+      "molecules": [
+        {
+          "name": "Isoamyl Acetate",
+          "smiles": "CC(=O)OCCC(C)C",
+          "simulation_weight": 0.50
+        },
+        {
+          "name": "Ethyl Butyrate",
+          "smiles": "CCCC(=O)OCC",
+          "simulation_weight": 0.20
+        },
+        {
+          "name": "3-Methylbutanal",
+          "smiles": "CC(C)CC=O",
+          "simulation_weight": 0.15
+        },
+        {
+          "name": "Hexanal",
+          "smiles": "CCCCCC=O",
+          "simulation_weight": 0.15
+        }
+      ]
+    },
+    {
+      "sample_id": 6,
+      "name": "wood_smoke",
+      "display_name": "Wood Smoke",
+      "molecules": [
+        {
+          "name": "Guaiacol",
+          "smiles": "COc1ccccc1O",
+          "simulation_weight": 0.35
+        },
+        {
+          "name": "4-Methylguaiacol",
+          "smiles": "COc1ccc(C)cc1O",
+          "simulation_weight": 0.25
+        },
+        {
+          "name": "Syringol",
+          "smiles": "COc1cccc(OC)c1O",
+          "simulation_weight": 0.20
+        },
+        {
+          "name": "4-Ethylguaiacol",
+          "smiles": "CCc1ccc(OC)c(O)c1",
+          "simulation_weight": 0.20
+        }
+      ]
+    }
+  ]
+}
